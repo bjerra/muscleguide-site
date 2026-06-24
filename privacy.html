@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — MuscleGuide</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         line-height: 1.65; color: #1a1a1a; background: #fff; margin: 0; }
+  main { max-width: 720px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  h1 { font-size: 1.7rem; line-height: 1.25; margin: 0 0 .25rem; }
+  h2 { font-size: 1.15rem; margin: 2rem 0 .5rem; }
+  .updated { color: #666; margin: 0 0 1.5rem; }
+  hr { border: none; border-top: 1px solid #e5e5e5; margin: 1.75rem 0; }
+  a { color: #0F6E56; }
+  ul { padding-left: 1.25rem; }
+  li { margin: .3rem 0; }
+  .back { display: inline-block; margin-top: 2rem; font-size: .95rem; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6e6e6; background: #161616; }
+    .updated { color: #9a9a9a; }
+    hr { border-top-color: #2c2c2c; }
+    a { color: #5DCAA5; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy Policy — MuscleGuide</h1>
+  <p class="updated"><strong>Last updated: 24 June 2026</strong></p>
+
+  <p>This Privacy Policy explains how the MuscleGuide app ("the App", "we", "us") handles information. MuscleGuide is a clinical assessment and treatment-planning tool for qualified massage and manual therapists.</p>
+
+  <p>We have designed the App to keep data on your device by default. We do not operate user accounts, and we do not maintain a central database of your sessions or your clients.</p>
+
+  <p>If you have any questions, contact us at <strong><a href="mailto:ebjarne@gmail.com">ebjarne@gmail.com</a></strong>.</p>
+
+  <hr>
+
+  <h2>1. Who is responsible for the data (important for therapists)</h2>
+  <p>MuscleGuide is used by a therapist to record assessments of their <strong>clients</strong>. The clinical information you enter about a client is <strong>your</strong> professional record.</p>
+  <ul>
+    <li>For the client information you enter, <strong>you (the therapist) are the data controller.</strong> You are responsible for having a lawful basis to record your clients' health information and for informing your clients about how you keep their records — the same as for any paper or digital case notes you maintain.</li>
+    <li>When you use the optional <strong>AI evaluation</strong> feature, we and our processing providers act on your behalf to process that information (see Section 4). We do not decide to process it — you do, by tapping "evaluate".</li>
+  </ul>
+  <p>We are the controller only for the limited operational data described in Sections 5–7 (subscription, abuse-prevention, and app settings data).</p>
+
+  <h2>2. Information stored on your device</h2>
+  <p>Most of what the App handles never leaves your device. Stored locally (in the app's database and settings) are:</p>
+  <ul>
+    <li><strong>Client records</strong> you create: client name, gender, age, history/anamnesis notes, medical-history flags, pain reports, posture findings, movement (ROM) and strength test results, palpation findings, treatment plans, exercise plans, and session notes.</li>
+    <li><strong>Your therapist profile</strong>: your name and an optional practice logo (used only to brand exported PDF handouts).</li>
+    <li><strong>App settings and preferences.</strong></li>
+  </ul>
+  <p>This information is stored on your device and is included in your device's normal <strong>iCloud backup</strong> if you have iCloud Backup enabled (this is controlled by your iOS settings, not by us). We cannot access your device or your iCloud backup.</p>
+  <p>You can delete individual clients and sessions in the App at any time, or remove all of it by deleting the App.</p>
+
+  <h2>3. Camera and photos</h2>
+  <p>The App uses the camera to measure posture and joint range of motion. Camera images are processed <strong>on your device</strong> to derive measurements and findings. <strong>Images are not uploaded to us or to any third party.</strong> Any data the App keeps from a capture is the resulting measurements/findings, stored locally as part of the session as described in Section 2.</p>
+
+  <h2>4. AI evaluation feature (optional)</h2>
+  <p>If you choose to run an <strong>AI evaluation</strong> of a session, the App sends a text summary of that session to our processing service for analysis and returns a written evaluation and treatment suggestions.</p>
+  <p><strong>What is sent:</strong> a clinical summary containing the client's gender and age, the history/notes you typed, and the assessment findings (pain, posture, movement, strength, palpation, red-flag screening, and the current treatment plan).</p>
+  <p><strong>What is <em>not</em> sent:</strong> the <strong>client's name is not included</strong> in the summary. Note, however, that free-text fields (such as history notes) are sent as written — please avoid typing directly identifying details (names, contact details) into free-text fields if you wish to minimise the personal data transmitted.</p>
+  <p><strong>How it is processed:</strong></p>
+  <ul>
+    <li>The summary is sent over an encrypted connection to our processing endpoint hosted on <strong>Cloudflare Workers</strong>, which forwards it to <strong>Anthropic</strong> (the AI provider) to generate the evaluation.</li>
+    <li>Under Anthropic's commercial API terms, submitted data is <strong>not used to train its models</strong> and is retained only briefly for safety and abuse-prevention purposes. See Anthropic's privacy terms for details.</li>
+    <li>The evaluation result is returned to your device and stored locally with the session. We do not keep a copy of the summary or the result.</li>
+  </ul>
+  <p>This feature is only active when you tap to use it. If you never use it, no session data is transmitted.</p>
+
+  <h2>5. Subscriptions</h2>
+  <p>Subscriptions (MuscleGuide Pro) are sold and billed through your <strong>Apple App Store</strong> account. Purchases are managed with the help of <strong>RevenueCat</strong>, which we use to verify subscription status. For this purpose a random, app-generated identifier and your purchase/transaction status are processed. We do <strong>not</strong> receive your name, email, or payment card details — those stay with Apple. See Apple's and RevenueCat's privacy policies for how they handle purchase data.</p>
+
+  <h2>6. Abuse-prevention and usage limits</h2>
+  <p>To keep the optional AI feature available and to prevent abuse, our Cloudflare endpoint records, for a short period, a <strong>random installation identifier</strong> generated by the App and your <strong>IP address</strong>, together with a count of evaluations, in order to enforce fair-use limits. These records expire automatically (within roughly two days for daily limits and about a month for monthly limits) and are not used to identify you or build a profile.</p>
+
+  <h2>7. Exercise images</h2>
+  <p>When you browse the exercise catalogue, illustrative images are loaded from a public content source (the open-source free-exercise-db on GitHub's CDN). Loading an image involves a standard web request, which exposes your device's IP address to that provider, as with any image on the internet.</p>
+
+  <h2>8. Data retention</h2>
+  <ul>
+    <li><strong>On-device data</strong> (Sections 2–3) is kept until you delete it in the App or uninstall the App.</li>
+    <li><strong>AI evaluation data</strong> (Section 4) is not retained by us; the AI provider retains it only briefly as described above.</li>
+    <li><strong>Abuse-prevention data</strong> (Section 6) expires automatically as described.</li>
+  </ul>
+
+  <h2>9. International transfers</h2>
+  <p>The AI evaluation and abuse-prevention processing involves providers (Cloudflare, Anthropic) that may process data outside your country, including in the United States. These providers offer data-transfer safeguards (such as Standard Contractual Clauses) in their data-processing terms. If you are in the EU/EEA or UK and act as a controller for your clients' data, you should review those providers' terms to satisfy your own transfer obligations.</p>
+
+  <h2>10. Your rights</h2>
+  <p>Because your client records are stored on your device and under your control, you can access, correct, export, or delete them directly in the App. For the limited data we process (Sections 5–7), and to exercise any rights you have under applicable law (including the GDPR — access, rectification, erasure, restriction, objection, and portability), contact us at <strong><a href="mailto:ebjarne@gmail.com">ebjarne@gmail.com</a></strong>. You may also lodge a complaint with your local data protection authority.</p>
+
+  <h2>11. Security</h2>
+  <p>Data on your device is protected by your device's operating-system security (passcode/biometrics and storage encryption). Data sent for AI evaluation is transmitted over encrypted (HTTPS) connections. No method of storage or transmission is completely secure, but we take reasonable measures to protect the limited data we handle.</p>
+
+  <h2>12. Children</h2>
+  <p>MuscleGuide is intended for use by qualified professionals and is not directed to children. We do not knowingly collect data from children through the App.</p>
+
+  <h2>13. Changes to this policy</h2>
+  <p>We may update this Privacy Policy from time to time. Material changes will be reflected by updating the "Last updated" date above and, where appropriate, through the App or our website.</p>
+
+  <h2>14. Contact</h2>
+  <p>
+    Björn Eriksson<br>
+    Sweden<br>
+    Email: <strong><a href="mailto:ebjarne@gmail.com">ebjarne@gmail.com</a></strong>
+  </p>
+
+  <a class="back" href="index.html">← Back to MuscleGuide support</a>
+</main>
+</body>
+</html>
